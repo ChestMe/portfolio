@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моё портфолио</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: rgba(15, 23, 42, 0.8);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 20px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #94a3b8;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #3b82f6;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #2563eb;
+    }
+
+    section {
+      padding: 80px 50px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Моё портфолио</h1>
+  <nav>
+    <a href="#about">Обо мне</a>
+    <a href="#projects">Проекты</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Привет, я разработчик 👋</h2>
+  <p>Делаю сайты, ботов и игры</p>
+  <button class="btn" onclick="scrollToSection('projects')">Мои проекты</button>
+</section>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <p>Я занимаюсь разработкой сайтов, Discord-ботов и игр в Roblox. Люблю создавать удобные и красивые интерфейсы.</p>
+</section>
+
+<section id="projects">
+  <h2>Проекты</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Discord бот</h3>
+      <p>Система модерации и уровней</p>
+    </div>
+    <div class="card">
+      <h3>Сайт</h3>
+      <p>Полная панель управления как у MEE6</p>
+    </div>
+    <div class="card">
+      <h3>Roblox игра</h3>
+      <p>Система кейсов и оружия</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Контакты</h2>
+  <p>Email: example@mail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Моё портфолио</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
